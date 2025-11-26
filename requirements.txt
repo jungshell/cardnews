@@ -1,0 +1,14 @@
+feedparser==6.0.10
+requests==2.31.0
+beautifulsoup4==4.12.2
+# lxml은 Python 3.13 호환성 문제로 제외 (beautifulsoup4만으로도 충분)
+transformers>=4.35.2
+torch>=2.6.0
+# sentencepiece는 transformers 설치 시 자동 포함되거나 별도 설치 가능
+slack-bolt==1.18.0
+slack-sdk==3.26.1
+python-dotenv==1.0.0
+flask==3.0.0
+Pillow>=10.1.0
+huggingface-hub>=0.19.4
+
