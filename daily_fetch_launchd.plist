@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.cardnews.dailyfetch</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Volumes/Samsung USB/cardnews_2/venv/bin/python</string>
+        <string>/Volumes/Samsung USB/cardnews_2/daily_fetch.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Volumes/Samsung USB/cardnews_2</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>9</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/tmp/daily_fetch_cardnews_2.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/daily_fetch_cardnews_2.log</string>
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
